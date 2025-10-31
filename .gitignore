@@ -1,0 +1,35 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated ICO files (for testing)
+*.ico
+
+# Test images
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+
+# Exception: Keep example files if added
+!example_*.png
+!example_*.jpg
